@@ -21,7 +21,7 @@
 
 <img align="right" width="320" src="https://user-images.githubusercontent.com/74038190/212284158-e840e285-664b-44d7-b79b-e264b5e54825.gif"/>
 
-- 🎓 3rd-year **B.Tech CSE (AI specialization)** student at **GH Raisoni College of Engineering, Nagpur** — CGPA **8.83/10**
+- 🎓 4th-year **B.Tech CSE (AI specialization)** student at **GH Raisoni College of Engineering, Nagpur** — CGPA **8.83/10**
 - 💼 Recently interned on the **Data Transformation & Operations** team at **Infocepts Data & AI**, automating enterprise data pipelines with AI-driven workflows
 - 🧩 Currently building **AgentOS**, a distributed runtime for multi-agent LLM orchestration
 - 💡 Driven by curiosity — I enjoy turning ambiguous, real-world problems into secure, scalable, production-ready AI systems, from architecture through observability
